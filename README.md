@@ -1,12 +1,12 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.3, para Windows.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.5, para Windows.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.3 (40 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.3-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.5 (51 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.5-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
@@ -15,6 +15,32 @@ Projeto independente, sem ligação oficial com a WorldSkills.
 ## Fotos
 
 ![Menu do Simulador WorldSkills, com o carro na oficina](fotos/menu.jpg)
+
+### Motor na bancada
+
+O motor inteiro sai peça por peça.
+
+![Motor completo na bancada, com a catraca soltando as bobinas](fotos/bancada-motor.jpg)
+
+Medida do cilindro, com o valor na folha.
+
+![Folha de medidas com o diâmetro do cilindro](fotos/bancada-medidas.jpg)
+
+Montagem do virabrequim, com o motor virado.
+
+![Virabrequim montado e torquímetro nas capas dos mancais](fotos/bancada-virabrequim.jpg)
+
+Cabeçote: o desenho mostra os parafusos apertados e o próximo da sequência.
+
+![Aperto do cabeçote, do centro para as pontas](fotos/bancada-cabecote.jpg)
+
+Corrente e marcas de sincronismo.
+
+![Engrenagens dos comandos com a corrente e as marcas](fotos/bancada-sincronismo.jpg)
+
+Compressão e vazamento em cada cilindro.
+
+![Quatro cilindros em corte, com os medidores de compressão](fotos/compressao-vazamento.jpg)
 
 ### Na roda e no freio
 
@@ -26,7 +52,7 @@ Roda fora, soltando o parafuso da pinça com a catraca.
 
 ![Catraca soltando o parafuso da pinça de freio](fotos/freio-pinca.jpg)
 
-### No motor
+### Elétrica e injeção do motor
 
 ![Cofre do motor aberto na oficina](fotos/motor-cofre.jpg)
 
@@ -38,10 +64,17 @@ Depois do conserto, motor funcionando e o osciloscópio no sensor de rotação.
 
 ![Osciloscópio mostrando o sinal do sensor de rotação, com o motor a 820 rpm](fotos/motor-osciloscopio.jpg)
 
+### Controles
+
+![Tela para trocar as teclas](fotos/controles.jpg)
+
 ## O que tem
 
 - Freio dianteiro e farol: desmontar, medir, achar o defeito, consertar e remontar.
-- Motor que não gira ou não pega.
+- Elétrica e injeção do motor: 292 defeitos em fios, sensores, injetores, bobinas e relés, com scanner, multímetro e osciloscópio.
+- Motor na bancada: desmontar, medir, montar, pôr no ponto e testar os cilindros.
+- Manual com fotos e passo a passo.
+- Controles editáveis.
 - Nota no fim.
 
 | Modo | Ajuda |
