@@ -1,12 +1,12 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.5, para Windows.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.5.1, para Windows. Esta versão corrige o jogo que fechava ao clicar no motor em 3D, na bancada.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.5 (51 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.5-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.5.1 (51 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.5.1-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
