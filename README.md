@@ -1,10 +1,10 @@
 # Simulador WorldSkills 33
 
-Simulador 3D para treinar a ocupação 33, Tecnologia Automotiva. Feito por Vitor Zamir, no SENAI Pernambuco. Versão 0.9.1, para Windows.
+Simulador 3D para treinar a ocupação 33, Tecnologia Automotiva. Feito por Vitor Zamir, no SENAI Pernambuco. Versão 0.10, para Windows.
 
 **[Abrir o site, com fotos e instruções](https://vitorzamir9.github.io/simulador-worldskills-33/)**
 
-**[Baixar o simulador (69 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-Windows.zip)**
+**[Baixar o simulador (70 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-Windows.zip)**
 
 ![Carro erguido no elevador de tesoura](fotos/elevador.jpg)
 
@@ -15,11 +15,14 @@ Simulador 3D para treinar a ocupação 33, Tecnologia Automotiva. Feito por Vito
 3. Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo". O jogo não tem assinatura digital.
 4. A primeira abertura pode levar cerca de um minuto. Depois abre em segundos.
 
-## Novo na 0.9.1
+## Novo na 0.10
 
-- Elevador refeito: a tesoura abre e fecha de verdade, presa no piso e nas pistas, e o macaco solta as rodas no alto.
-- A roda do mouse no painel vermelho muda a altura do carro. O botão direito trava.
-- O elevador funciona em todas as aulas do box do carro.
+- Conectores, fios e chicote com muito mais detalhe, de perto e no cofre do carro.
+- O estrago aparece no fio: partido, amassado, com a capa gasta ou oxidado. Alguns ficam escondidos, e só a medida acha.
+- A central tem os três conectores, e cada um solta para medir o chicote.
+- Defeito novo: pino recuado no conector. O motor passou de 292 para 348 defeitos.
+- Capítulo novo no manual e duas aulas novas sobre fio e conector.
+- Placas SENAI-PE nos carros.
 
 ## Aviso
 
