@@ -1,26 +1,25 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.8, para Windows.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.9, para Windows.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.8 (62 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.8-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.9 (69 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.9-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
 3. Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo". O aviso pode aparecer porque o jogo não tem assinatura digital.
 4. Na primeira vez, a abertura pode levar cerca de um minuto, com um tempo sem nada na tela. Espere. Depois abre em segundos.
 
-## Novo na 0.8
+## Novo na 0.9
 
-- Elétrica do carro inteiro, dos dois lados: faróis, lanternas, setas, freio, ré, neblina, buzina, limpador, vidros, travas, luz interna, tomada, desembaçador, ventoinha e ventilador. São 457 defeitos.
-- Os comandos funcionam. Sente no banco e ligue a chave de luzes, a alavanca da seta, os vidros. As luzes acendem, o limpador varre, a buzina toca.
-- Caminho do fio: a corrente aparece acesa por dentro do carro, da bateria até a massa.
-- Esquema elétrico de cada circuito, com multímetro.
-- 24 aulas novas. Seis delas são com o carro bom, só para aprender por onde a corrente passa.
-- 17 capítulos novos no manual, com a tensão esperada em cada ponto.
+- Motor novo em 3D, peça por peça: bloco, cabeçote com câmaras e válvulas, comandos, corrente, virabrequim, pistões, bielas, bronzinas, bombas, coletores, alternador e compressor.
+- O mesmo motor aparece no cavalete, na mesa, na mão e no cofre do carro.
+- Cofre refeito: câmbio, motor de partida, alternador com correia, coletor de escape, admissão com borboleta, caixa do filtro, radiador e mangueiras.
+- Sensores, injetores e chicote mudaram de lugar para combinar com o motor novo.
+- Manual com fotos novas e com o lugar certo de cada sensor.
 
 ## Fotos
 
@@ -52,7 +51,13 @@ Motor do vidro e trava, com o forro da porta fora.
 
 ### Diagnóstico no carro
 
-![Cofre do motor, visto de perto](fotos/carro-cofre.jpg)
+![Cofre do motor, sem a capa](fotos/carro-cofre.jpg)
+
+![Motor no cofre, com o escape na frente e os injetores atrás](fotos/motor-no-carro.jpg)
+
+![Injetores, bobinas, corpo de borboleta e caixa do filtro de ar](fotos/injetores.jpg)
+
+![Multímetro no motor de partida, com a ponta no borne 50](fotos/motor-partida.jpg)
 
 Multímetro no conector da bobina 2, com o passo na parte de baixo.
 
@@ -70,7 +75,9 @@ Osciloscópio no sensor de rotação, no painel com o esquema elétrico.
 
 ![Box do motor, com o cavalete azul e a estante de peças novas](fotos/box-motor.jpg)
 
-![Catraca puxando um parafuso do motor](fotos/motor-catraca.jpg)
+![Motor de perto, com coletor de admissão, injetores e alternador](fotos/motor-perto.jpg)
+
+![Catraca na mão, na frente do motor](fotos/motor-catraca.jpg)
 
 ![Súbito medindo o cilindro do bloco](fotos/motor-medida.jpg)
 
@@ -126,4 +133,4 @@ O carro e os valores são fictícios. Para trabalhar em um carro de verdade, use
 
 Feito com Godot Engine (licença MIT) e fonte Inter (SIL Open Font License 1.1).
 
-Modelos 3D de Ryn.Works (reyn.ad), literallylara, Arm MTEd. e Zarrar Abbas, em CC BY 4.0, com cor, tamanho e posição mudados. Lista completa e links em [LICENCAS.txt](LICENCAS.txt).
+Modelos 3D de Ryn.Works (reyn.ad), literallylara, Arm MTEd. e Zarrar Abbas, em CC BY 4.0, com cor, tamanho e posição mudados. O motor foi adaptado de dois modelos, "300Tdi", de Andrew Andjelic (MIT), e "HONDA Bseries b20 Vtec ENGINE", de migobmx (CC BY 3.0), com medidas, proporções e cores mudadas. Lista completa e links em [LICENCAS.txt](LICENCAS.txt).

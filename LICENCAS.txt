@@ -40,3 +40,33 @@ Mudancas feitas: cor, tamanho e posicao.
 - "Micrometer", de Arm MTEd. (ArmMTEd) - https://sketchfab.com/3d-models/7e980698fcf04719a99074b086686016
 - "Digital Torque Wrench - Mechanic Tool", de Zarrar Abbas (zarrarabbas73) - https://sketchfab.com/3d-models/059bd068f4224fefa6752b9557baf7fd
 - "Engine Stand - Mechanic Workshop Tool", de Zarrar Abbas (zarrarabbas73) - https://sketchfab.com/3d-models/644352371a6a47879a397bf88da8a228
+
+MOTOR 3D
+As pecas do motor foram adaptadas de dois modelos e completadas com modelagem propria.
+Mudancas feitas: medidas, proporcoes, cor, menos triangulos e marcas apagadas.
+
+- "HONDA Bseries b20 Vtec ENGINE", de migobmx (miguel sanchez) - https://www.thingiverse.com/thing:2552367
+  Creative Commons Atribuicao 3.0 (CC BY 3.0) - https://creativecommons.org/licenses/by/3.0/
+- "300Tdi", de Andrew Andjelic - https://github.com/andrewandjelic/300tdi
+
+MIT License
+
+Copyright (c) 2026 Andrew Andjelic
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
