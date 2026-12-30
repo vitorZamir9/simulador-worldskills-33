@@ -1,42 +1,61 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.5.1, para Windows. Esta versão corrige o jogo que fechava ao clicar no motor em 3D, na bancada.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.6, para Windows.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.5.1 (51 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.5.1-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.6 (54 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.6-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
 3. Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo". O aviso pode aparecer porque o jogo não tem assinatura digital.
+4. Na primeira vez, a abertura pode levar cerca de um minuto, com um tempo sem nada na tela. Espere. Depois abre em segundos.
+
+## Novo na 0.6
+
+- Menu de aulas, que diz o que se faz e o que se aprende em cada uma.
+- Multímetro, osciloscópio e scanner usados no próprio carro, com capas para tirar.
+- Box do motor em 3D: você anda em volta dele, troca a ferramenta e puxa a catraca.
+- Treino e Prova com assunto escolhido e ordem de serviço mais ou menos direta.
+- Corrigido o jogo que podia fechar em "Correia e sincronismo".
 
 ## Fotos
 
 ![Menu do Simulador WorldSkills, com o carro na oficina](fotos/menu.jpg)
 
-### Motor na bancada
+![Lista de aulas de injeção e ignição](fotos/aulas.jpg)
 
-O motor inteiro sai peça por peça.
+A ordem de serviço diz a reclamação do cliente e por onde começar.
 
-![Motor completo na bancada, com a catraca soltando as bobinas](fotos/bancada-motor.jpg)
+![Ordem de serviço de um motor que treme](fotos/ordem-servico.jpg)
 
-Medida do cilindro, com o valor na folha.
+### Diagnóstico no carro
 
-![Folha de medidas com o diâmetro do cilindro](fotos/bancada-medidas.jpg)
+![Cofre do motor, visto de perto](fotos/carro-cofre.jpg)
 
-Montagem do virabrequim, com o motor virado.
+Multímetro no conector da bobina 3, com o passo na parte de baixo.
 
-![Virabrequim montado e torquímetro nas capas dos mancais](fotos/bancada-virabrequim.jpg)
+![Ponta vermelha no pino 1 da bobina 3 e o visor em 12,58 V](fotos/carro-multimetro.jpg)
 
-Cabeçote: o desenho mostra os parafusos apertados e o próximo da sequência.
+De dentro, você gira a chave, pisa no acelerador e liga o scanner.
 
-![Aperto do cabeçote, do centro para as pontas](fotos/bancada-cabecote.jpg)
+![Interior do carro, visto do banco do motorista](fotos/carro-interior.jpg)
 
-Corrente e marcas de sincronismo.
+Osciloscópio no sensor de rotação, no painel com o esquema elétrico.
 
-![Engrenagens dos comandos com a corrente e as marcas](fotos/bancada-sincronismo.jpg)
+![Osciloscópio mostrando o sinal do sensor de rotação, com o motor a 820 rpm](fotos/motor-osciloscopio.jpg)
+
+### Motor no cavalete
+
+![Catraca puxando um parafuso do motor](fotos/motor-catraca.jpg)
+
+![Súbito medindo o cilindro do bloco](fotos/motor-medida.jpg)
+
+As peças que saem ficam na mesa.
+
+![Peças do motor organizadas na mesa](fotos/motor-mesa.jpg)
 
 Compressão e vazamento em cada cilindro.
 
@@ -52,18 +71,6 @@ Roda fora, soltando o parafuso da pinça com a catraca.
 
 ![Catraca soltando o parafuso da pinça de freio](fotos/freio-pinca.jpg)
 
-### Elétrica e injeção do motor
-
-![Cofre do motor aberto na oficina](fotos/motor-cofre.jpg)
-
-Multímetro no pino 86 do relé principal: quase sem tensão, sinal de defeito no caminho.
-
-![Esquema elétrico do motor com o multímetro mostrando 0,01 V](fotos/motor-multimetro.jpg)
-
-Depois do conserto, motor funcionando e o osciloscópio no sensor de rotação.
-
-![Osciloscópio mostrando o sinal do sensor de rotação, com o motor a 820 rpm](fotos/motor-osciloscopio.jpg)
-
 ### Controles
 
 ![Tela para trocar as teclas](fotos/controles.jpg)
@@ -72,7 +79,7 @@ Depois do conserto, motor funcionando e o osciloscópio no sensor de rotação.
 
 - Freio dianteiro e farol: desmontar, medir, achar o defeito, consertar e remontar.
 - Elétrica e injeção do motor: 292 defeitos em fios, sensores, injetores, bobinas e relés, com scanner, multímetro e osciloscópio.
-- Motor na bancada: desmontar, medir, montar, pôr no ponto e testar os cilindros.
+- Motor no cavalete: desmontar, medir, montar, pôr no ponto e testar os cilindros.
 - Manual com fotos e passo a passo.
 - Controles editáveis.
 - Nota no fim.
