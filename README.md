@@ -1,24 +1,26 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.7, para Windows.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.8, para Windows.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.7 (55 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.7-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.8 (62 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.8-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
 3. Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo". O aviso pode aparecer porque o jogo não tem assinatura digital.
 4. Na primeira vez, a abertura pode levar cerca de um minuto, com um tempo sem nada na tela. Espere. Depois abre em segundos.
 
-## Novo na 0.7
+## Novo na 0.8
 
-- Box novo, no estilo do box de Xangai: divisórias brancas, elevador de tesoura com pistas, alinhador, bancadas azuis, cronômetro e público.
-- Injetor, bobina, sensores, bomba, multímetro, micrômetro, torquímetro e cavalete com modelos 3D mais detalhados.
-- Capas azuis nos para-lamas durante o diagnóstico do motor.
-- Fotos do manual refeitas.
+- Elétrica do carro inteiro, dos dois lados: faróis, lanternas, setas, freio, ré, neblina, buzina, limpador, vidros, travas, luz interna, tomada, desembaçador, ventoinha e ventilador. São 457 defeitos.
+- Os comandos funcionam. Sente no banco e ligue a chave de luzes, a alavanca da seta, os vidros. As luzes acendem, o limpador varre, a buzina toca.
+- Caminho do fio: a corrente aparece acesa por dentro do carro, da bateria até a massa.
+- Esquema elétrico de cada circuito, com multímetro.
+- 24 aulas novas. Seis delas são com o carro bom, só para aprender por onde a corrente passa.
+- 17 capítulos novos no manual, com a tensão esperada em cada ponto.
 
 ## Fotos
 
@@ -33,6 +35,20 @@ Projeto independente, sem ligação oficial com a WorldSkills.
 A ordem de serviço diz a reclamação do cliente e por onde começar.
 
 ![Ordem de serviço de um motor que treme](fotos/ordem-servico.jpg)
+
+### Elétrica do carro
+
+Farol baixo ligado, com o caminho do fio aceso. Laranja é o positivo, azul é o comando do relé e branco é a massa.
+
+![Carro com o chicote aceso por dentro da lataria, da frente até a traseira](fotos/caminho-do-fio.jpg)
+
+![Esquema do farol baixo, com fusíveis, relé, chave, lâmpadas e massa](fotos/esquema-farol.jpg)
+
+![Traseira do carro com as luzes de freio acesas](fotos/luz-freio.jpg)
+
+Motor do vidro e trava, com o forro da porta fora.
+
+![Porta do motorista sem forro, vista de dentro](fotos/porta.jpg)
 
 ### Diagnóstico no carro
 
@@ -83,6 +99,7 @@ Roda fora, soltando o parafuso da pinça com a catraca.
 ## O que tem
 
 - Freio dianteiro e farol: desmontar, medir, achar o defeito, consertar e remontar.
+- Elétrica do carro: 457 defeitos em 15 circuitos, com multímetro.
 - Elétrica e injeção do motor: 292 defeitos em fios, sensores, injetores, bobinas e relés, com scanner, multímetro e osciloscópio.
 - Motor no cavalete: desmontar, medir, montar, pôr no ponto e testar os cilindros.
 - Manual com fotos e passo a passo.
