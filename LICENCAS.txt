@@ -23,3 +23,20 @@ SOFTWARE.
 
 FONTE INTER - https://github.com/rsms/inter
 SIL Open Font License 1.1 - https://openfontlicense.org
+
+MODELOS 3D
+Creative Commons Atribuicao 4.0 (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+Mudancas feitas: cor, tamanho e posicao.
+
+- "Fuel Injector - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/5cb4820bb5ee44c28c903bc434742763
+- "Ignition Coil - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/58150c56900c4a81a6926f1a878c9e9d
+- "Heated Oxygen Sensor - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/ef26e6a2124549188d7dac7ef64ae17b
+- "Vacuum Sensor - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/e46809180acc43caa040fc1f17109ead
+- "Intake Air Temperature Sensor - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/782186847cda4c4587325f021cacc02b
+- "Water Temperature Sensor - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/dbd9a38fffc0494e8b17bca2d81ef2e9
+- "Knock Sensor - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/01de9e09770b443c9796fadf6597b990
+- "Fuel Pump - Simplified", de Ryn.Works (reyn.ad) - https://sketchfab.com/3d-models/f36da5ed8f334b5b8d770a011e95f2f1
+- "[CC0] Generic Multimeter", de literallylara - https://sketchfab.com/3d-models/f7b47524f3cb4af6a8e7ae1bbe21f671
+- "Micrometer", de Arm MTEd. (ArmMTEd) - https://sketchfab.com/3d-models/7e980698fcf04719a99074b086686016
+- "Digital Torque Wrench - Mechanic Tool", de Zarrar Abbas (zarrarabbas73) - https://sketchfab.com/3d-models/059bd068f4224fefa6752b9557baf7fd
+- "Engine Stand - Mechanic Workshop Tool", de Zarrar Abbas (zarrarabbas73) - https://sketchfab.com/3d-models/644352371a6a47879a397bf88da8a228

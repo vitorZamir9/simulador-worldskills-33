@@ -1,29 +1,32 @@
 # Simulador WorldSkills #33
 
-Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.6, para Windows.
+Simulador de treino para a ocupação 33, Tecnologia Automotiva. Versão 0.7, para Windows.
 
 Projeto independente, sem ligação oficial com a WorldSkills.
 
 ## Baixar
 
-**[Baixar o Simulador WorldSkills 0.6 (54 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.6-Windows.zip)**
+**[Baixar o Simulador WorldSkills 0.7 (55 MB)](https://github.com/vitorZamir9/simulador-worldskills-33/raw/main/Simulador-WorldSkills-0.7-Windows.zip)**
 
 1. Baixe o arquivo e extraia o zip.
 2. Abra `Simulador WorldSkills.exe`. Não precisa instalar nada nem ter internet.
 3. Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo". O aviso pode aparecer porque o jogo não tem assinatura digital.
 4. Na primeira vez, a abertura pode levar cerca de um minuto, com um tempo sem nada na tela. Espere. Depois abre em segundos.
 
-## Novo na 0.6
+## Novo na 0.7
 
-- Menu de aulas, que diz o que se faz e o que se aprende em cada uma.
-- Multímetro, osciloscópio e scanner usados no próprio carro, com capas para tirar.
-- Box do motor em 3D: você anda em volta dele, troca a ferramenta e puxa a catraca.
-- Treino e Prova com assunto escolhido e ordem de serviço mais ou menos direta.
-- Corrigido o jogo que podia fechar em "Correia e sincronismo".
+- Box novo, no estilo do box de Xangai: divisórias brancas, elevador de tesoura com pistas, alinhador, bancadas azuis, cronômetro e público.
+- Injetor, bobina, sensores, bomba, multímetro, micrômetro, torquímetro e cavalete com modelos 3D mais detalhados.
+- Capas azuis nos para-lamas durante o diagnóstico do motor.
+- Fotos do manual refeitas.
 
 ## Fotos
 
 ![Menu do Simulador WorldSkills, com o carro na oficina](fotos/menu.jpg)
+
+![Box com o carro no elevador, painel vermelho, monitor e bancada de EPI](fotos/box.jpg)
+
+![Carro erguido no elevador de tesoura](fotos/elevador.jpg)
 
 ![Lista de aulas de injeção e ignição](fotos/aulas.jpg)
 
@@ -35,9 +38,9 @@ A ordem de serviço diz a reclamação do cliente e por onde começar.
 
 ![Cofre do motor, visto de perto](fotos/carro-cofre.jpg)
 
-Multímetro no conector da bobina 3, com o passo na parte de baixo.
+Multímetro no conector da bobina 2, com o passo na parte de baixo.
 
-![Ponta vermelha no pino 1 da bobina 3 e o visor em 12,58 V](fotos/carro-multimetro.jpg)
+![Pontas do multímetro no conector da bobina 2 e o visor em 12,58 V](fotos/carro-multimetro.jpg)
 
 De dentro, você gira a chave, pisa no acelerador e liga o scanner.
 
@@ -48,6 +51,8 @@ Osciloscópio no sensor de rotação, no painel com o esquema elétrico.
 ![Osciloscópio mostrando o sinal do sensor de rotação, com o motor a 820 rpm](fotos/motor-osciloscopio.jpg)
 
 ### Motor no cavalete
+
+![Box do motor, com o cavalete azul e a estante de peças novas](fotos/box-motor.jpg)
 
 ![Catraca puxando um parafuso do motor](fotos/motor-catraca.jpg)
 
@@ -102,4 +107,6 @@ O carro e os valores são fictícios. Para trabalhar em um carro de verdade, use
 
 ## Licenças de terceiros
 
-Feito com Godot Engine (licença MIT) e fonte Inter (SIL Open Font License 1.1). Veja [LICENCAS.txt](LICENCAS.txt).
+Feito com Godot Engine (licença MIT) e fonte Inter (SIL Open Font License 1.1).
+
+Modelos 3D de Ryn.Works (reyn.ad), literallylara, Arm MTEd. e Zarrar Abbas, em CC BY 4.0, com cor, tamanho e posição mudados. Lista completa e links em [LICENCAS.txt](LICENCAS.txt).
